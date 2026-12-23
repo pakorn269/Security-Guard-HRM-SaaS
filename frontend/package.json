@@ -30,7 +30,7 @@
     "@dnd-kit/sortable": "^10.0.0",
     "@dnd-kit/utilities": "^3.2.2",
     "@hookform/resolvers": "^5.4.0",
-    "@line/liff": "^2.29.1",
+    "@line/liff": "^2.31.1",
     "@react-google-maps/api": "^2.20.8",
     "@sentry/react": "^10.66.0",
     "@tailwindcss/vite": "^4.3.3",
